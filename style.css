@@ -1,0 +1,744 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: sans-serif;
+}
+.dots-btn{
+    width: 30px;
+    height: 30px;
+}
+.dots{
+    margin-right: 10px;
+}
+.li-1{
+    list-style: none;
+
+}
+a{
+    text-decoration: none;
+    font-size: x-large;
+    font-weight: normal;
+    color: black;
+}
+.logo-img{
+    width:25px;
+    height: 25px;
+    margin-right: 5px;
+    background-color: rgb(47, 47, 244);
+    border-radius: 10px;
+    padding: 5px 5px;
+}
+.nav-btn{
+    width:120px;
+    height: 40px;
+    font-size: medium;
+    border: none;
+    border-radius: 20px;
+    background-color: rgb(53, 53, 255);
+    color: white;
+
+}
+.logo{
+    display: flex;
+    align-items: center;
+    margin-left: 20px;
+}
+@media (min-width:1024px) {
+    .logo{
+        padding-left: 150px;
+    }
+    
+}
+.menue{
+        display: none;
+}
+@media (min-width:1024px) {
+    .menue{
+        display: flex;
+        align-items: center;
+        
+    }
+    ul{
+        display: flex;
+        gap: 3rem;
+        align-items: center;
+    }
+    .dots{
+        display: none;
+    }
+
+    @media (min-width:1024px) {
+        .min-div-tex{
+            padding-left: 150px;
+            margin-top: 100px;
+            padding-right: 150px;
+        }
+        .star-img{
+            margin-bottom: 20px;
+        }
+     
+        
+    }
+ 
+
+   
+    
+}
+.nav-btn-div{
+    display: none;
+    margin-right: 100px;
+}
+@media (min-width:1024px) {
+    .nav-btn-div{
+        display: inline-block;
+        padding-right: 140px;
+    }
+    
+}
+
+
+nav{
+    display: flex;
+    justify-content: space-between;
+    position: fixed;
+    width: 100%;
+    top: 0;
+     left: 0; 
+     
+     height: 70px;
+     background-color: rgb(253, 255, 254);
+     align-items: center;
+  
+}
+
+    
+
+.min-div-img{
+    margin: 0px  20px 20px;
+}
+.min-h1{
+    margin-bottom: 20px;
+     line-height: 40px;
+     font-size: 40px;
+     /* font-weight: 50px; */
+}
+@media (min-width:1024px) {
+    .min-h1{
+        font-size: 60px;
+        line-height:65px ;
+    }
+    
+}
+.min-d-t{
+    margin: 0 20px;
+    
+}
+.min-div{
+    margin-top: 70PX;
+    /* display: flex; */
+    justify-content: space-between;
+}
+  @media (min-width:1024px) {
+        .min-div{
+            display: flex;
+            justify-content: space-between;
+            /* margin-top: 100px; */
+        }
+        
+    }
+#min-p{
+    line-height: 25px;
+}
+.video-img{
+    width: 25px;
+    height: 25px;
+    margin-right: 10px;
+    border: 2px solid rgb(84, 79, 84);
+    border-radius: 50%;
+}
+.video-btn{
+    display: flex;
+    align-items: center;
+}
+.min-div-btns{
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+    margin-top: 20px;
+    margin-left: 20px;
+}
+.bookcal-btn{
+    width: 120px;
+    height: 40px;
+    border: none;
+    /* border: none; */
+    border-color: white;
+    background-color: rgb(93, 93, 246);
+    color: white;
+    border-radius: 20px;
+}
+
+.scrol-img{
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+}
+.two{
+margin-left: -15px;
+border: 2px solid white;
+}
+.tree{
+    margin-left: -15px;
+    border: 2px solid white;
+}
+.apoinment{
+    margin-top: 40px;
+    margin-left: 20px;
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    line-height: 25px;
+}
+.min-img{
+    width: 380px;
+    border-radius: 20px;
+    margin-top: 40px;
+}
+@media (min-width:1024px) {
+    .min-img{
+        margin-top: 0;
+        margin-right: 200px;
+        width: 500px;
+        height: 620px;
+        border-radius: 30px;
+        margin-top: 40px;
+      
+        
+    }
+    
+}
+.virtual-consultation{
+    background-color: rgb(229, 247, 248);
+    margin: 0 20px;
+    padding-top: 25px;
+    border-radius: 20px;
+    margin-bottom: 20px;
+}
+@media (min-width:1024px) {
+  .virtual-consultation{
+    display: flex;
+    flex-direction: column;
+    /* padding-left: 100px; */
+    margin-left: 170px;
+    margin-right: 200px;
+    margin-top: 50px;
+    padding-left: 10px;
+   
+  }
+    
+}
+.str{
+    width: 20px;
+    height: 20px;
+    
+}
+.star{
+    display: flex;
+    gap: 10px;
+    margin-top: 20px;
+    padding-left: 20px;
+}
+@media (min-width:1024px) {
+    .star-text-div{
+        display: flex;
+        align-items: center;
+        margin-bottom: 30px;
+    }
+    .All-forms{
+        display: flex;
+ 
+        
+    }
+   
+    
+}
+.star-h1{
+    padding-left: 20px;
+}
+
+.formGrop{
+    display: flex;
+    flex-direction: column;
+    padding: 0 20px;
+    margin-top: 15px;
+}
+label{
+    margin-bottom: 10px;
+}
+input{
+    height: 50px;
+    border: none;
+    border-radius: 10px;
+    padding-left: 15px;
+}
+.star-btn{
+    padding-left: 10px;
+    margin: 15px;
+    padding-bottom: 40px;
+}
+@media (min-width:1024px) {
+    .star-btn{
+        padding-top: 30px;
+    }
+    input{
+        width: 275px;
+    }
+    
+}
+.submit{
+    width: 150px;
+    height: 45px;
+    border:none;
+    background-color: blue;
+    color: white;
+    font-size: medium;
+    border-radius: 40px;
+
+}
+.virtual-consultation-foter{
+    padding-left: 20px;
+    padding-bottom: 35px;
+}
+@media (min-width:1024px) {
+    .virtual-consultation-foter{
+        display: flex;
+        align-items: center;
+        gap: 2rem;
+        padding-bottom: 10px;
+    }
+    #h1-200k{
+        padding-top: 10px;
+    }
+    #p-2k{
+        width: 200px;
+    }
+    
+}
+#h1-200k{
+    padding-bottom: 15px;
+}
+
+/* Section two is start ..................... */
+
+
+.why-us-li{
+    margin-left: 40px;
+    
+}
+
+.why-us-li::marker{
+    color: blue;
+    font-size: 22px;
+}
+#why-us-h1{
+    margin-top: 15px;
+    padding-left: 20px;
+    padding-right: 40px;
+    
+}
+@media (min-width:1024px) {
+    .why-us{
+    margin-top: 40px;
+    margin-left: 160px;
+    display: flex;
+    }
+    #why-us-h1{
+        /* padding-right: 600px; */
+        line-height: 40px;
+    }
+    .why-us-01{
+        padding-right: 400px;
+    }
+    @media (min-width:1024px) {
+        .why-us-01{
+            margin-right: 200px;
+        }
+        #why-us-h1{
+            margin-right: 200px;
+            line-height: 50px;
+            font-size: 35px;
+        }
+        
+        
+    }
+    .why-us-img-div{
+        margin-left: 20px;
+    }
+   
+
+
+}
+.why-us-01{
+    margin-top: 50px;
+
+}
+#why-us-01-h4{
+  
+   border: 2px solid grey;
+    width: 40px;
+    height: 40px;
+    margin-left: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+   border-radius: 50%;
+
+}
+
+.why-us-01{
+    display: flex;
+    gap: 20px;
+    padding-right: 30px;
+
+}
+#why-us-01-h2{
+    
+    margin-bottom: 10px;
+}
+.why-us-btn-div{
+    padding-left: 20px;
+    margin-top: 40px;
+}
+.why-us-btn{
+    width: 140px;
+    height: 45px;
+    border: none;
+    color: white;
+    background-color: blue;
+    font-size: medium;
+    border-radius: 25px;
+}
+.why-us-img{
+    
+    margin: 0 22px;
+    margin-top: 40px;
+    width: 380px;
+    border-radius: 10px;
+    /* position: relative; */
+}
+@media (min-width:1024px) {
+    .why-us-img{
+        width: 450px;
+        margin-right: 210px;
+    }
+    
+}
+.why-us-doctor{
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    border: 1px solid gray;
+    margin-right: 10px;
+}
+.onediv{
+    margin-bottom: 10px;
+}
+.why-us-doctor-d{
+    display: flex;
+    align-items: center;
+    line-height: 25px;
+}
+.why-us-h44{
+    display: block;
+}
+.why-us-img-tex{
+    padding-top: 20px;
+    margin-left: 41px;
+    width: 320px;
+    box-shadow: 0 0 10px gray;
+    position: absolute;
+    background-color: white;
+    margin-top: -220px;
+    padding-left: 20px;
+    border-radius: 10px;
+    
+}
+@media (min-width:1024px) {
+    .why-us-img-tex{
+        margin-left: -60px;
+    }
+}
+.availableDocros{
+    padding-bottom: 15px;
+    line-height: 25px;
+}
+.Mettour-btn{
+    width: 280px;
+    height: 50px;
+    border: none;
+    color: rgb(11, 33, 173);
+    background-color: #cff5f7;
+    font-size: medium;
+    border-radius: 10px;
+
+}
+.Mettour-btn-div{
+    margin-top: 10px;
+    margin-bottom: 10px;
+    margin-left: 10px;
+    padding-bottom: 5px;
+}
+
+/* ///////////////////////SECTION TREE IS STARTS /////////////// */
+.secvices-li::marker{
+    color: blue;
+    font-size: 22px;
+   
+}
+ 
+#services-id{
+    display: flex;
+    justify-content: center;
+    margin-top: 100px;
+}
+
+#services-h1{
+   text-align: center;
+   padding: 15px 20px;
+   line-height: 40px;
+   font-size: 16px;
+}
+
+.Pediatrics-img{
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background-color: #cff5f7;
+    padding: 20px;
+    margin-top: 15px;
+    
+}
+.victor-icon{
+    width: 30px;
+}
+.victor-div{
+    display: flex;
+    margin-top: 30px;
+    /* align-items: center; */
+    gap: 10px;
+    justify-content: center;
+   
+}
+.Pediatrics-img-div{
+    display: flex;
+    justify-content: center;
+
+}
+#Pediatrics-h1{
+    margin: 40px 0 25px ;
+}
+.Pediatrics{
+    text-align: center;
+    border-radius: 20px;
+    margin: 0 20px;
+     padding: 20px 40px 30px 40px;
+     background-color: aliceblue;
+     line-height: 25px;
+     margin-bottom: 20px;
+     
+
+     
+}
+@media (min-width:1024px) {
+    .Pediatrics{
+        width: 300px;
+    }
+    .services-boxes{
+    display: flex;
+    flex-wrap: wrap ;
+    justify-content: center;
+    margin-top: 40PX;
+}
+}
+
+.about-imgg{
+    width: 390px;
+    border-radius: 15px;
+
+}
+.about-img{
+    display: flex;
+    justify-content: center;
+    margin-top: 100px;
+}
+@media (min-width:1024px) {
+    .about-img{
+    margin-top: 40px;
+    margin-left: 180px;
+    border-radius: 20px;
+}
+    
+}
+.about-h1{
+    padding-left: 20px;
+    padding-top: 10px;
+     line-height: 40px;
+  
+}
+.about-text{
+    padding-top: 40px;
+    padding-right: 40px;
+}
+@media (min-width:1024px) {
+    .about-text{
+        
+        /* margin-right: 200px; */
+        padding-right: 250px;
+        margin-left: 160px;
+    }
+    
+}
+.mission-img{
+    width: 25px;
+    height: 25px;
+    border-radius: 50%;
+    padding: 10px;
+    background-color: white;
+    box-shadow: 0 0 2px gray;
+}
+.about-ourmission{
+    display: flex;
+    margin-left: 20px;
+    gap: 2rem;
+    margin-top: 50px;
+    line-height: 25px;
+}
+.ourmisson-h3{
+    padding-bottom: 10px;
+}
+.about-btn{
+    width: 130px;
+    height: 40px;
+    color: white;
+    background-color: rgb(4, 4, 240);
+    border-radius: 20px;
+    border: none;
+    margin-left: 20px;
+    margin-top: 40px;
+    font-size: medium;
+}
+@media (min-width:1024px) {
+    .about{
+        display: flex;
+        /* justify-content: center; */
+        /* gap:rem; */
+        justify-content: space-between;
+       
+    }
+ 
+   
+}
+
+/* ........................FFEATURES SECTRION ........... */
+.features-h1{
+    text-align: center;
+    padding: 20PX 30PX 40PX;
+}
+.features{
+    text-align: center;
+    margin: 0 20px;
+     padding: 20px 40px 30px 40px;
+     line-height: 25px;
+     border: 1px solid rgb(196, 186, 186);
+     margin-bottom: 1px;
+
+     
+
+     
+}
+@media (min-width:1024px) {
+    .features{
+        width: 300px;
+        margin: 0;
+        
+    }}
+    .ubdate{
+          background-color: #f2ffff;;
+    }
+
+    /* ////////////////// */
+    @media (min-width:1024px) {
+        .features-boxes{
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            padding: 0 50px;
+            margin-top: 20px;
+            margin-bottom: 200px;
+        }
+        .new{
+            border-bottom:none ;
+        }
+        .features-h1{
+            padding: 20px  500px 40px;
+        }
+        
+    }
+    .n-t{
+        padding: 0 20px;
+    }
+#why-us-01-h4-new{
+  
+   /* border: 2px solid grey; */
+    width: 30px;
+    height: 30px;
+    margin-left: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+   border-radius: 50%;
+   background-color: blue;
+   color: white;
+
+}
+.how-itwork-div-one-tex{
+    padding-left: 20px;
+    margin-top: 15px;
+    padding-right: 90px;
+}
+#how-id{
+    padding-bottom: 30px;
+}
+
+.how-it-work-img-1{
+   width: 385px;
+   border-radius: 10px;
+}
+.how-itwork-div-one-img{
+    margin-left: 20px;
+    margin-top: 20px;
+}
+/* .numtwo{
+    margin-top: 40px;
+    margin-bottom: 15px;
+} */
+ .newbox{
+    margin-top: 40px;
+ }
+ .special0{
+    margin-left: 20px;
+ }
+ @media (min-width:1024px) {
+    .Howitworks{
+        display: flex;
+    }
+    
+ 
+    .special{
+        /* order: 1; */
+        display: flex;
+        flex-direction: column-reverse;
+        margin-top: 0;
+       
+    }
+}
