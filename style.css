@@ -91,7 +91,7 @@ a{
 @media (min-width:1024px) {
     .nav-btn-div{
         display: inline-block;
-        padding-right: 140px;
+        padding-right: 90px;
     }
     
 }
@@ -119,14 +119,17 @@ nav{
 .min-h1{
     margin-bottom: 20px;
      line-height: 40px;
-     font-size: 40px;
+     font-size: 40px;/
      /* font-weight: 50px; */
 }
 @media (min-width:1024px) {
     .min-h1{
-        font-size: 60px;
-        line-height:65px ;
+        font-size: 50px;
+        line-height:55px ;
     }
+    .min-div-img{
+    margin: 0px  0px 20px;
+}
     
 }
 .min-d-t{
@@ -142,6 +145,8 @@ nav{
         .min-div{
             display: flex;
             justify-content: space-between;
+
+            gap: 50px;
             /* margin-top: 100px; */
         }
         
@@ -203,13 +208,15 @@ border: 2px solid white;
     width: 380px;
     border-radius: 20px;
     margin-top: 40px;
+    height: 500px;
 }
 @media (min-width:1024px) {
     .min-img{
         margin-top: 0;
         margin-right: 200px;
-        width: 500px;
-        height: 620px;
+        /* margin-left: 20px; */
+        width: 450px;
+        height: 560px;
         border-radius: 30px;
         margin-top: 40px;
       
@@ -291,7 +298,7 @@ input{
         padding-top: 30px;
     }
     input{
-        width: 275px;
+        width: 230px;
     }
     
 }
@@ -361,10 +368,10 @@ input{
     }
     @media (min-width:1024px) {
         .why-us-01{
-            margin-right: 200px;
+            margin-right: 100px;
         }
         #why-us-h1{
-            margin-right: 200px;
+            margin-right: 100px;
             line-height: 50px;
             font-size: 35px;
         }
@@ -499,7 +506,7 @@ input{
 #services-id{
     display: flex;
     justify-content: center;
-    margin-top: 100px;
+    margin-top: 80px;
 }
 
 #services-h1{
@@ -507,6 +514,20 @@ input{
    padding: 15px 20px;
    line-height: 40px;
    font-size: 16px;
+}
+@media (min-width:1024px) {
+    #services-h1{
+        padding-right: 480px;
+        padding-left: 480px;
+                 padding-left: 450px;
+    padding-right:450px;
+    line-height: 50px;
+    font-size:20px;
+    }
+    .service-h11{
+        font-size: 190px;
+   
+    }
 }
 
 .Pediatrics-img{
@@ -535,13 +556,13 @@ input{
 
 }
 #Pediatrics-h1{
-    margin: 40px 0 25px ;
+    margin: 30px 0 15px ;
 }
 .Pediatrics{
     text-align: center;
     border-radius: 20px;
     margin: 0 20px;
-     padding: 20px 40px 30px 40px;
+     padding: 20px 40px 20px 40px;
      background-color: aliceblue;
      line-height: 25px;
      margin-bottom: 20px;
@@ -551,7 +572,7 @@ input{
 }
 @media (min-width:1024px) {
     .Pediatrics{
-        width: 300px;
+        width: 250px;
     }
     .services-boxes{
     display: flex;
@@ -570,12 +591,20 @@ input{
     display: flex;
     justify-content: center;
     margin-top: 100px;
+    width: auto;
 }
 @media (min-width:1024px) {
-    .about-img{
-    margin-top: 40px;
+    .about-imgg{
+    /* margin-top: 40px; */
     margin-left: 180px;
     border-radius: 20px;
+    width: 550px;
+    height: 490px;
+    
+}
+.about-img{
+  
+    margin-top: 80px;
 }
     
 }
@@ -592,9 +621,10 @@ input{
 @media (min-width:1024px) {
     .about-text{
         
-        /* margin-right: 200px; */
-        padding-right: 250px;
-        margin-left: 160px;
+        margin-top: 40px;
+        /* padding-right: 250px; */
+        margin-left: 16px;
+        padding-right: 200px;
     }
     
 }
@@ -632,8 +662,13 @@ input{
         display: flex;
         /* justify-content: center; */
         /* gap:rem; */
-        justify-content: space-between;
+        /* justify-content: space-between; */
+        /* padding-right: 300px; */
+        /* gap: 2rem; */
        
+    }
+    .about-ourmission{
+        padding-right: 100px;
     }
  
    
@@ -658,7 +693,7 @@ input{
 }
 @media (min-width:1024px) {
     .features{
-        width: 300px;
+        width: 275px;
         margin: 0;
         
     }}
@@ -673,8 +708,9 @@ input{
             flex-wrap: wrap;
             justify-content: center;
             padding: 0 50px;
+            margin-right: 20px;
             margin-top: 20px;
-            margin-bottom: 200px;
+            margin-bottom: 100px;
         }
         .new{
             border-bottom:none ;
@@ -699,15 +735,17 @@ input{
    border-radius: 50%;
    background-color: blue;
    color: white;
+   margin-top: 20px;
 
 }
 .how-itwork-div-one-tex{
     padding-left: 20px;
     margin-top: 15px;
-    padding-right: 90px;
+    padding-right: 60px;
+    line-height: 25px;
 }
 #how-id{
-    padding-bottom: 30px;
+    padding-bottom: 15px;
 }
 
 .how-it-work-img-1{
@@ -731,14 +769,902 @@ input{
  @media (min-width:1024px) {
     .Howitworks{
         display: flex;
+        align-items: center;
+        margin-right: 210px;
+        margin-left: 160px;
+         .img3{
+        height: 230px;
+        width: 335px;
+        /* line-height: 25px; */
     }
     
+    }
+   
  
     .special{
-        /* order: 1; */
         display: flex;
         flex-direction: column-reverse;
         margin-top: 0;
+
+    }
+    .img2{
+        width: 335px;
+    }
+    .special0{
+        margin-top: 20px;
+    }
+    .newp{
+        padding-right: 100px;
+        line-height: 25px;
+    }
+  
+}
+
+/* ....................................... */
+
+.Testimonial-star{
+    width: 20px;
+    height: 20px;
+}
+.Testimonial-img{
+    width: 60px;
+    height: 60px;
+}
+.Testimonial-box-one-hed{
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    padding: 30px 0px 20px 20px;
+}
+.Testimonial-box-one-div{
+    background-color: rgb(241, 251, 251);
+    margin: 0 20px ;
+    border-radius: 20px;
+    margin-bottom: 20PX;
+    line-height: 25PX;
+}
+.Testimonial-p{
+    
+    margin: 0px 15px 30px 20px ;
+}
+.Testimonial-star-div{
+        padding: 0px 0px 20px 20px;
+}
+
+@media (min-width:1024px) {
+    .Testimonial-boxes{
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        margin-right: 10px;
+    }
+    .Testimonial-box-one-div{
+        width: 340px;
+        margin-left: 5px;
+
+
+    }
+
+    
+}
+/* ................................ */
+
+.blg-img-one{
+    width: 385px;
+    border-radius: 10px;
+    margin-left: 20px;
+}
+@media (min-width:1024px) {
+
+    .blg-img-one{
+        margin-left: 0;
+    }
+}
+
+
+
+
+.blog-h2{
+    padding-top: 20px;
+    margin-left: 20px;
+    padding-right: 50px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid rgb(210, 204, 204);
+    margin-right: 20px;
+}
+.clok{
+    width: 20px;
+    height: 20px;
+    margin-right: 5px;
+    
+}
+.time{
+    display: flex;
+    align-items: center;
+}
+.clendar{
+    display: flex;
+    align-items: center;
+}
+.blog-date{
+    margin-left: 20px;
+    margin-top: 10px;
+    display: flex;
+    gap: 1rem;
+}
+.blog-div-one{
+    /* margin-bottom: 30px; */
+}
+@media (min-width:1024px) {
+    .blog-div{
+        display: flex;
+        justify-content: center;
+        margin-left: 220px;
+        margin-right: 240px;
+     
+        gap: 1rem;
+    }
+    
+}
+/* .blog-up{
+    height: 250px;
+    /* width: 300px; */
+ 
+@media (min-width:1024px) {
+ .blog-up{
+    /* width: 350px; */
+    height: 280px;
+ }   
+ .blogtwo{
+    width: 420px;
+    height: 280px;
+ }
+ .blogtree{
+    height: 280px;
+ }
+
+}
+
+/* ....................................... */
+.question-div-one{
+    /* padding-left:20px ; */
+    display: flex;
+    justify-content: space-between;
+    /* padding-right: 20px; */
+    align-items: center;
+    padding-bottom: 20px;
+    border-bottom: 1px solid rgb(227, 227, 227);
+    margin: 0 20px;
+    margin-bottom: 20px;
+    margin-top: 10px;
+}
+.plass-mark{
+    /* background-color: rgb(158, 158, 242); */
+    width: 30px;
+    height: 30px;
+    font-size: 
+    x-large;
+    border-radius: 50%;
+    background-color: blue;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 1px;
+    color: white;
+
+}
+@media (min-width:1024px) {
+    .question-div{
+        display: flex;
+        justify-content: center;
+        flex-direction: column;
+        margin: 30px 420px 0;
+    }
+    
+}
+
+.contact-li::marker{
+    color: rgb(252, 252, 252);
+    
+}
+.contact-li{
+    margin-left: 20px;
+    align-items: center;
+    color: white;
+    /* padding-bottom: 30px; */
+    
+}
+.con-h1{
+    padding-top: 30px;
+}
+.contact-us{
+    background-color: rgb(1, 114, 167);
+    color: white;
+    padding-left: 20px;
+    /* padding-top: 50px; */
+}
+#conid{
+    color: white;
+}
+
+    
+
+.contact-us-star{
+    padding-right: 40px;
+    padding-bottom: 40px;
+}
+.cont-star{
+    padding-top:30px ;
+}
+
+.inp-cont0{
+    background-color: transparent;
+    border: none;
+    border-bottom: 1px solid white;
+    color: white;
+    outline: none;
+    border-radius: 0;
+}
+
+.inp-cont0::placeholder{
+    color: white;
+}
+.inpot-cont{
+    display: flex;
+    padding-bottom: 30px;
+    gap: 1rem;
+}
+  .contact-li{
+        padding-top: 40px;
+    }
+@media (min-width:1024px) {
+    .cont-min{
+        display: flex;
+        justify-content: space-between;
+        /* padding: 0 200px; */
+        
+    }
+    .inp-cont0{
+        width: 300px;
+    
+    }
+    .contact-li{
+        padding-top: 40px;
+    }
+  
+
+    
+    .contact-us{
+        padding: 0 200px;
+        padding-bottom: 50px;
+       
        
     }
+    .con-h1{
+        padding-right: 10px;
+        line-height: 41px;
+    }
+
+    
+}
+.contact-us{
+    
+        padding-bottom: 50px;
+       
+       
+    }
+.updadt{
+    width: 380px;
+    padding-bottom: 100px;
+}
+
+@media (min-width:1024px) {
+    .updadt{
+        width: 630px;
+
+    }
+    
+}
+
+.submit-cont{
+    width: 130px;
+    height: 50px;
+    background-color: white;
+    /* color: black; */
+    color: blue;
+    font-size: medium;
+    border-radius: 40px;
+    border: none;
+    margin-top: 50px;
+
+}
+
+
+/* ................Foter is starts look at ..................... */
+footer{
+margin-top: 40px;
+
+}
+#footer-p{
+    padding-left: 20px;
+    padding-top: 20px;
+    padding-right: 40px;
+}
+.footer-btn{
+    width:120px;
+    height: 40px;
+    font-size: medium;
+    border: none;
+    border-radius: 20px;
+    background-color: rgb(53, 53, 255);
+    color: white;
+
+}
+.footer-btn-div{
+    padding-left: 20px;
+    padding-top: 40px;
+    padding-bottom: 50px;
+}
+.footer-inp{
+    border: none;
+    width: 200px;
+    height: 50px;
+    background-color: rgb(203, 246, 239);
+    margin-right: 10px;
+}
+.footer-inp::placeholder{
+    color: 
+    black;
+}
+.form-div-two{
+    padding: 20px;
+
+}
+.inp-btn{
+    
+    margin-top: 30px;
+    margin-bottom: 15px;
+    align-items: center;
+}
+.subsvribe-btn{
+    width: 150px;
+    height: 50px;
+    background-color: blue;
+    border: none;
+    font-size: medium;
+    color: white;
+    border-radius: 10px;
+}
+@media (min-width:1024px) {
+ .min-footer-div{
+    display: flex;
+    /* flex-direction: column; */
+    justify-content: space-between;
+  
+
+ }
+ #footer-p{
+    
+    margin-left: 150px;
+    /* padding-right: 45PX; */
+    width: 350PX;
+    line-height: 30PX;
+ }   
+ .inp-btn{
+    display: flex;
+ }
+ .footer-btn-div{
+    padding-left: 170px;
+ }
+
+ .footer-inp{
+    width: 300PX;
+
+ }
+}
+
+
+/* ........................ */
+.footer-links-one{
+    display: flex ;
+    justify-content: space-between;
+    margin-right: 80px;
+    line-height: 30px;
+}
+.page li{
+    list-style: none;
+
+}
+.page a{
+    text-decoration: none;
+    font-size: medium;
+
+
+}
+.link-h3{
+    padding-top: 20px;
+    padding-bottom: 20px;
+}
+@media (min-width:1024px) {
+    .foorer-links{
+        display: flex;
+        justify-content: space-between;
+        margin-top: 50PX;
+       
+        margin-right: 130PX;
+        
+    }
+   .page ul{
+    display: 
+    inline-block;
+
+   }
+   .footer-links-one{
+    display: flex;
+    justify-content: space-between;
+    gap: 5rem;
+   }
+    
+    
+}
+
+
+
+/* ................. About is start ..... */
+
+.getstart{
+    width: 130px;
+    height: 50px;
+    background-color: rgb(95, 95, 255);
+    color: white;
+    border-radius: 30px;
+    border: none;
+
+
+}
+
+.about-head{
+    margin-top: 100px;
+}
+.about-li-div{
+    display: flex;
+    justify-content: center;
+    margin-bottom: 20px;
+
+}
+.about-h11{
+    text-align: center;
+}
+.about-getstart{
+    display: flex;
+    justify-content: center;
+    margin-top: 30px;
+}
+.albomeimg1{
+    width: 385px;
+    border-radius: 20px;
+    margin-bottom: 20px;
+    height: 438px;
+}
+.albomdiv1{
+    padding-left: 20px;
+}
+.about-albom{
+    margin-top: 50px;
+}
+.about-persentage1{
+    display: flex;
+    padding-left: 20px;
+    padding-right: 20px;
+
+    gap: 6rem;
+    
+}
+.about-persentage1{
+    padding-left: 10px;
+}
+.persetage{
+    text-align: center;
+}
+.about-persentage2{
+    margin-top: 30px;
+    display: flex;
+    padding-left: 20px;
+    padding-right: 20px;
+      gap: 6rem;
+}
+.persetage-h1{
+    color: rgb(95, 158, 240);
+}
+
+
+@media (min-width:1024px) {
+
+    .about-albom{
+        display: flex;
+        justify-content: center;
+        margin-right: 40px;
+     
+    }
+    .albomeimg1{
+        width: 335px;
+    }
+    .about-h11{
+        padding-right: 450px;
+        padding-left:  450px;
+        font-size: 50px;
+        line-height: 60px;
+    }
+    .about-persentage{
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        line-height: 40px;
+        gap: 200px;
+        font-size: 20px;
+    }
+    .about-persentage1{
+        margin-top: 30px;
+        gap: 150px;
+    }
+     .about-persentage2{
+
+        gap: 150px;
+    }
+}
+.ourmission-img-one{
+    width: 300px;
+    height: 450PX;
+    border-radius: 40%;
+}
+.ourmission-img-div-one{
+    margin-left: 105PX;
+}
+.ourmission-min-div{
+    margin-top: 100PX;
+}
+.ourmission-img-two{
+    height: 300px;
+    width: 170px;
+    border-radius: 90px;
+
+}
+.ourmission-img-div-two{
+
+    margin-left:  20px;
+    margin-top: -305px;
+
+}
+
+.qalb{
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    background-color: white;
+    box-shadow: 0 0 5px gray;
+    padding: 5px;
+}
+.ourmission-img-textone{
+    display: flex;
+    margin-left: 20px;
+    padding-right: 30px;
+    margin-bottom: 30px;
+}
+.qalb{
+    margin-right: 20px;
+}
+.ourmission-h3{
+    padding-bottom: 10px;
+}
+.ourmission-h1{
+    margin-left: 20px;
+    padding-right: 30px;
+    margin-bottom: 40px;
+    margin-top: 10px;
+    line-height: 45px;
+}
+
+.ourmission-text{
+    margin-top: 50px;
+}
+.about-back-acall-btn{
+    width: 150px;
+    height: 50px;
+    border: none;
+    background-color: blue;
+    color: white;
+    font-size: medium;
+    border-radius: 50px;
+}
+.about-back-acall{
+    margin-left: 20px;
+}
+@media (min-width:1024px) {
+    .ourmission-min-div{
+        display: flex;
+        justify-content: space-between;
+        margin-left: 160px;
+        margin-right: 150px;
+        gap: 100px;
+        padding-right: 200px;
+       
+
+    }
+    .about-back-acall{
+    
+}
+.ourmission-img-text{
+    line-height: 25px;
+}
+.ourmission-text{
+    margin-top: 0px;
+   
+}
+    
+} 
+/* ...........OUR VISION IS START .............. */
+.our-vision{
+    margin-top: 70PX;
+}
+.our-vision-imd{
+    width: 385px;
+    margin-left:   20px;
+    border-radius: 20px;
+    margin-bottom: 40px;
+}
+
+.v-div{
+    width:  20px;
+    height: 20px;
+    background-color: blue;
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.teckmarks-text-one{
+    display: flex;
+    gap: 10px;
+    padding-left: 20px;
+    margin-bottom: 15px;
+}
+
+.our-vision-h1{
+    margin-top: 10px;
+    padding-left: 20px;
+    padding-right: 50px;
+    margin-bottom: 30px;
+}
+.our-vision-btn{
+    width: 130px;
+    height: 45px;
+    background-color: blue;
+    color: white;
+    font-size: medium;
+    border-radius: 30px;
+    border: none;
+
+}
+.our-vision-btn-div{
+    margin-left: 20px;
+    margin-top: 30px;
+}
+.our-vision-h1{
+    line-height: 45px;
+   
+}
+@media (min-width:1024px) {
+    .our-vision{
+       
+        display: flex;
+        flex-direction: row-reverse;
+        justify-content: center;
+        margin-right: 200px;
+        margin-left: 155px;
+        
+
+    }
+
+    .our-vision-imd{
+    
+        height: 470px;
+        width: 500px;
+
+}
+.our-vision-imd-div{
+    margin-top: 40px ;
+}
+.our-vision-text{
+    margin-top: 80px;
+    padding-right: 40px;
+    line-height: 25px;
+}
+    
+}
+
+.our-values-min-div{
+    background-color: #cff5f7;
+    padding-bottom: 20px;
+    margin-bottom: 40px;
+}
+
+.compassion-img{
+    width: 30px;
+    height: 30px;
+    background-color: white;
+    padding: 10px;
+    border-radius: 15px;
+
+}
+.compassion-img-div{
+    padding-bottom: 40px;
+    padding-top: 30px;
+    padding-left: 30px;
+}
+
+.compassion-txt{
+    color: white;
+    padding-left: 30px;
+    padding-right: 30px;
+    line-height: 23px;
+    
+}
+.compassion-img-h3{
+    padding-bottom: 20px;
+}
+
+
+
+.compassion-li::marker{
+    color: blue;
+    font-size: 22px;
+    
+}
+.compassion-ul-div{
+    margin-top: 45px;
+    display: flex;
+    justify-content: center;
+    padding-top: 30px;
+}
+.our-values{
+    padding-left: 20px;
+    padding-top: 30px;
+}
+.our-values-h1{
+    line-height: 40px;
+  margin-bottom: 40px;
+  padding-left: 20px;
+  padding-top: 20px;
+   
+}
+@media (min-width:1024px) {
+    .our-values-h1{
+        text-align: center;
+        padding-left:  500px;
+        padding-right: 500px;
+        padding-bottom: 0px;
+        margin-bottom: 5;
+    }
+    
+}
+.compassion{
+    background-color: rgb(11, 170, 227);
+    margin-right: 20px;
+    padding-bottom: 40px;
+    border-radius: 20px;
+  margin-bottom: 30px;
+    
+}
+
+@media (min-width:1024px) {
+    .our-values{
+        display: flex;
+        justify-content: center ;
+        margin: 0 165px 0 155px;
+        
+    }
+    
+}
+
+/* .................. */
+.team-h1{
+    text-align: center;
+    margin-top: 15px;
+    padding: 0 10px;
+}
+.team-victor{
+    width: 20px;
+    height: 20px;
+    border: 1px solid rgb(232, 229, 229);
+    background-color: white;
+    padding: 5px;
+    border-radius: 10px;
+}
+.team-img1-text{
+    display: flex;
+    justify-content: space-between;
+    margin-top: 15px;
+    padding: 0 20px 5px 20px;
+    align-items: center;
+   
+}
+
+.team-img1{
+    width: 385px;
+    margin-left: 20px;
+    background-color: #f2ffff;
+    border-radius: 20px;
+    
+}
+@media (min-width:1024px) {
+    .team-img1{
+        width: 345px;
+        height: 360px;
+    }
+
+}
+
+.team-imgs-min-div{
+    margin-top: 40px;
+}
+#team-p{
+    padding-left: 20px;
+}
+.team-img1-min{
+    margin-bottom: 40px;
+}
+.team-img-up{
+    height: 400px;
+}
+@media (min-width:1024px) {
+
+    .team-imgs-min-div{
+    display: flex;
+    justify-content: center ;
+    flex-wrap: wrap;
+    margin-right: 40px;
+
+}
+.Team-h1{
+    padding-left: 450px;
+    padding-right:450px;
+    line-height: 50px;
+    font-size:40px;
+}
+.Testimonial-h1{
+     padding-left: 430px;
+    padding-right:430px;
+    line-height: 50px;
+    font-size:40px;
+}
+
+.team-img-up{
+    height: 360px;
+     width: 345px;
+}
+
+}
+
+/* ..................... */
+.upser{
+    
+    padding-top: 40px;
+    padding-bottom: 10px;
+}
+
+/* .............. */
+.testbox{
+    margin-bottom: 30px;
+}
+
+/* .........Doctors.... */
+.uptem{
+    padding-top: 40px;
+}
+
+/* ........blog............ */
+.newblog{
+    display: flex;
+    flex-wrap: wrap;
 }
